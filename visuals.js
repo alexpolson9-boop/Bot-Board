@@ -110,5 +110,7 @@ const BOT_GROUPS = [
     ids: ["resistance-candle", "resistance-candle-exit30", "resistance-candle-jpy-eur",
           "resistance-candle-10to1", "resistance-candle-daytime", "resistance-candle-no-jpy-eur"] },
   { id: "other", name: "OTHER IDEAS", note: "follow-Bitcoin, the Apprentice", color: "#9a6ce8" },
+  { id: "mine", name: "MY BOTS", note: "bots you build on the BOTS page", color: "#c9a227" },
 ];
-const botGroupOf = id => (BOT_GROUPS.find(g => g.ids && g.ids.includes(id)) || BOT_GROUPS[3]).id;
+const botGroupOf = id => String(id).startsWith("custom-") ? "mine"
+  : (BOT_GROUPS.find(g => g.ids && g.ids.includes(id)) || BOT_GROUPS[3]).id;

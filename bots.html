@@ -47,6 +47,26 @@ window.unchanged = function (key, data) {
   .gtab.on { color: var(--yellow); border-color: var(--yellow); box-shadow: 0 0 14px -4px var(--yellow), 3px 3px 0 #000; }
   .gtab.on b { color: var(--text); }
   @media (max-width: 760px) { .gtabs { gap: 8px; } .gtab { padding: 8px 10px; font-size: 10px; flex: 1 1 40%; } }
+  .mk { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin: 8px 0 12px; }
+  .mk label { display: flex; gap: 8px; align-items: center; padding: 8px 10px; border: 2px solid var(--line); border-radius: 8px;
+    background: rgba(22, 10, 54, .85); font: 19px/1.1 var(--term); cursor: pointer; }
+  .mk label:has(input:checked) { border-color: var(--yellow); color: var(--yellow); }
+  .mk input { width: 18px; height: 18px; accent-color: #ffd319; }
+  .mk small { color: var(--muted); margin-left: auto; }
+  .bform { display: grid; gap: 10px; }
+  .bform .r { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font: 19px/1.2 var(--term); color: var(--muted); }
+  .bform input[type=text], .bform select { background: rgba(22, 10, 54, .95); color: var(--text); border: 3px solid var(--line);
+    border-radius: 8px; padding: 6px 10px; font: 20px/1 var(--term); }
+  .bform input[type=text] { min-width: min(260px, 100%); }
+  .bform input:focus-visible, .bform select:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+  .mine-list { display: grid; gap: 8px; margin: 6px 0 14px; }
+  .mine-list .it { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding: 8px 12px; border: 2px solid var(--line);
+    border-radius: 8px; background: rgba(22, 10, 54, .85); font: 19px/1.2 var(--term); }
+  .mine-list .it b { font: 11px/1.4 var(--pixel); font-weight: normal; }
+  .mine-list .it .sp { flex: 1; color: var(--muted); }
+  .linkish { all: unset; cursor: pointer; font: 10px/1 var(--pixel); color: var(--muted); padding: 6px 8px; border: 2px solid var(--line); border-radius: 6px; }
+  .linkish:hover { color: var(--yellow); border-color: var(--yellow); }
+  .linkish:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
     .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
   </style>
 </head>
@@ -195,6 +215,7 @@ function render(all) {
         <div class="tap">${filter === b.id ? "&#9660; SHOWING BELOW" : "TAP FOR DETAILS"}</div>
       </button>`;
     }).join("");
+  const bp = $("builder"); if (bp) bp.hidden = group !== "mine";
   const chosen = s.bots.find(b => b.id === filter);
   $("arrow").innerHTML = chosen ? `&#9660; ${esc(chosen.name)} &#9660;` : "";
   $("compare").hidden = filter !== "all";
