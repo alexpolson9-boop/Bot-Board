@@ -4,7 +4,7 @@
 :root {
   --bg: #0b0620; --bg2: #140a33; --panel: rgba(22, 10, 54, .88); --line: #3b2a7a;
   --pink: #ff3ea5; --cyan: #2de2e6; --yellow: #ffd319; --purple: #a259ff; --orange: #ff9a3c;
-  --peach: #ffc48a; --amber: #ffb000;
+  --peach: #ffc48a; --amber: #ffb000; --lilac: #d4a8ff;
   --text: #f3ecff; --muted: #b9a8e0; --good: #39ff88; --bad: #ff4d6d;
   --pixel: "Press Start 2P", ui-monospace, Consolas, monospace;
   --term: "VT323", ui-monospace, Consolas, monospace;
@@ -562,6 +562,7 @@ svg text { font-family: "VT323", monospace; }
 .bot.rose { border-color: #ff8fc8; box-shadow: 0 0 18px -6px #ff8fc8; }
 .bot.peach { border-color: #ffc48a; box-shadow: 0 0 18px -6px #ffc48a; }
 .bot.amber { border-color: #ffb000; box-shadow: 0 0 18px -6px #ffb000; }
+.bot.lilac { border-color: #d4a8ff; box-shadow: 0 0 18px -6px #d4a8ff; }
 .bot.ice { border-color: #b8f2ff; box-shadow: 0 0 18px -6px #b8f2ff; }
 .bot.white { border-color: #f2f2f7; box-shadow: 0 0 22px -4px #f2f2f7; border-style: double; border-width: 5px; }
 .bothead { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
@@ -579,6 +580,7 @@ svg text { font-family: "VT323", monospace; }
 .rose .botname, .pick.rose .nm { color: #ff8fc8; }
 .peach .botname, .pick.peach .nm { color: #ffc48a; }
 .amber .botname, .pick.amber .nm { color: #ffb000; }
+.lilac .botname, .pick.lilac .nm { color: #d4a8ff; }
 .ice .botname, .pick.ice .nm { color: #b8f2ff; }
 .white .botname, .pick.white .nm { color: #f2f2f7; text-shadow: 0 0 8px #f2f2f7; }
 .pick.white { border-style: double; border-width: 5px; }
@@ -597,6 +599,7 @@ svg text { font-family: "VT323", monospace; }
 .pick.on.rose { border-color: #ff8fc8; box-shadow: 0 0 22px -4px #ff8fc8, 4px 4px 0 #000; }
 .pick.on.peach { border-color: #ffc48a; box-shadow: 0 0 22px -4px #ffc48a, 4px 4px 0 #000; }
 .pick.on.amber { border-color: #ffb000; box-shadow: 0 0 22px -4px #ffb000, 4px 4px 0 #000; }
+.pick.on.lilac { border-color: #d4a8ff; box-shadow: 0 0 22px -4px #d4a8ff, 4px 4px 0 #000; }
 .pick.on.ice { border-color: #b8f2ff; box-shadow: 0 0 22px -4px #b8f2ff, 4px 4px 0 #000; }
 .pick.on.white { border-color: #f2f2f7; box-shadow: 0 0 26px -2px #f2f2f7, 4px 4px 0 #000; }
 .badge { font: 9px var(--pixel); padding: 6px 8px; border: 2px solid currentColor; border-radius: 3px; letter-spacing: 1px; }
