@@ -54,6 +54,8 @@ window.unchanged = function (key, data) {
   .mk input { width: 18px; height: 18px; accent-color: #ffd319; }
   .mk small { color: var(--muted); margin-left: auto; }
   .bform { display: grid; gap: 10px; }
+  .bform .r[hidden], .bform span[hidden], .linkish[hidden] { display: none; }
+  .bform .r label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
   .bform .r { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font: 19px/1.2 var(--term); color: var(--muted); }
   .bform input[type=text], .bform select { background: rgba(22, 10, 54, .95); color: var(--text); border: 3px solid var(--line);
     border-radius: 8px; padding: 6px 10px; font: 20px/1 var(--term); }
